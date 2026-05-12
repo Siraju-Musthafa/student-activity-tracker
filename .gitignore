@@ -1,0 +1,6 @@
+# Frontend
+frontend/dist/
+frontend/.env
+
+# Backend
+backend/__pycache__
